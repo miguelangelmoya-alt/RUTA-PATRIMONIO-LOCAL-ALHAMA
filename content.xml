@@ -1,0 +1,1883 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260527105204GJORBU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260527105204T5OVHA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>RUTA PATRIMONIO LOCAL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Ruta patrimonial en Alhama de Almería</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Miguel Ángel Moya Vizcaíno</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>REA consistente en la elaboración de una ruta patrimonial por el municipio de Alhama de Almería con el alumnado de 1º BTO en la asignatura &quot;Patrimonio Cultural y Artístico de Andalucía&quot;</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779871853564</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mpntqvn4-7ays8ixp7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Introducción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Introducción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvn4-7ays8ixp7</odePageId>
+      <odeBlockId>block-1779445683936-dyber3zxr</odeBlockId>
+      <blockName>Presentación y descripción</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvn4-7ays8ixp7</odePageId>
+          <odeBlockId>block-1779445683936-dyber3zxr</odeBlockId>
+          <odeIdeviceId>idevice-1779445683932-6v6z1s3wx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>CENTRO DE INTERÉS O TEMÁTICA</strong></p>
+<p style="text-align: justify;">La temática del proyecto será el Patrimonio Cultural y Artístico local, con especial atención a los elementos arquitectónicos y etnográficos del municipio, pudiendo extenderlo a la región geográfica del mismo, siendo esta la Alpujarra Almeriense. De esta forma, vinculamos al alumnado con su entorno cercano. El proyecto gira en torno a la identificación, análisis y difusión del patrimonio mediante herramientas digitales. </p>
+<p style="text-align: justify;"><strong>NIVEL </strong></p>
+<p style="text-align: justify;">El nivel al que va dirigido es 1º Bachillerato, enmarcándose el proyecto en la asignatura de Patrimonio Cultural y Artístico de Andalucía. </p>
+<p style="text-align: justify;"><strong>TEMPORALIZACIÓN</strong></p>
+<p style="text-align: justify;">La temporalización del proyecto será de 8 sesiones, siendo esta materia de dos horas semanales. </p>
+<p style="text-align: justify;">Las dos primeras sesiones se centrarán en ampliar la información sobre los elementos patrimoniales seleccionados haciendo uso de las fuentes disponibles, tanto en Internet como en los archivos de la biblioteca del Centro. </p>
+<p style="text-align: justify;">El resto de sesiones se destinarán a que el alumnado realice el proyecto haciendo uso de los ordenadores del Centro. </p>
+<p style="text-align: justify;"><strong>MATERIA O MATERIAS IMPLICADAS</strong></p>
+<p style="text-align: justify;">La materia implicada es Patrimonio Cultural y Artístico de Andalucía. Si bien, en caso de ser necesario, el proyecto es perfectamente compatible con otras materias como TIC, Geografía o Historia del Arte, teniendo así un carácter transversal. </p>
+<p style="text-align: justify;"><br /><strong>IDIOMA</strong></p>
+<p style="text-align: justify;">Se realizará en castellano, si bien, al estar el Centro haciendo un proyecto de bilinguismo relacionado con la temática, se puede realizar la traducción del contenido una vez finalizado. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779445683932-6v6z1s3wx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>CENTRO DE INTERÉS O TEMÁTICA</strong></p>\n<p style=\"text-align: justify;\">La temática del proyecto será el Patrimonio Cultural y Artístico local, con especial atención a los elementos arquitectónicos y etnográficos del municipio, pudiendo extenderlo a la región geográfica del mismo, siendo esta la Alpujarra Almeriense. De esta forma, vinculamos al alumnado con su entorno cercano. El proyecto gira en torno a la identificación, análisis y difusión del patrimonio mediante herramientas digitales. </p>\n<p style=\"text-align: justify;\"><strong>NIVEL </strong></p>\n<p style=\"text-align: justify;\">El nivel al que va dirigido es 1º Bachillerato, enmarcándose el proyecto en la asignatura de Patrimonio Cultural y Artístico de Andalucía. </p>\n<p style=\"text-align: justify;\"><strong>TEMPORALIZACIÓN</strong></p>\n<p style=\"text-align: justify;\">La temporalización del proyecto será de 8 sesiones, siendo esta materia de dos horas semanales. </p>\n<p style=\"text-align: justify;\">Las dos primeras sesiones se centrarán en ampliar la información sobre los elementos patrimoniales seleccionados haciendo uso de las fuentes disponibles, tanto en Internet como en los archivos de la biblioteca del Centro. </p>\n<p style=\"text-align: justify;\">El resto de sesiones se destinarán a que el alumnado realice el proyecto haciendo uso de los ordenadores del Centro. </p>\n<p style=\"text-align: justify;\"><strong>MATERIA O MATERIAS IMPLICADAS</strong></p>\n<p style=\"text-align: justify;\">La materia implicada es Patrimonio Cultural y Artístico de Andalucía. Si bien, en caso de ser necesario, el proyecto es perfectamente compatible con otras materias como TIC, Geografía o Historia del Arte, teniendo así un carácter transversal. </p>\n<p style=\"text-align: justify;\"><br /><strong>IDIOMA</strong></p>\n<p style=\"text-align: justify;\">Se realizará en castellano, si bien, al estar el Centro haciendo un proyecto de bilinguismo relacionado con la temática, se puede realizar la traducción del contenido una vez finalizado. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvn8-xxj5z59fy</odePageId>
+  <odeParentPageId>page-mpntqvn4-7ays8ixp7</odeParentPageId>
+  <pageName>Descripción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvn8-xxj5z59fy</odePageId>
+      <odeBlockId>block-1779447400570-dc5rioqlo</odeBlockId>
+      <blockName>DESCRIPCIÓN GENERAL</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvn8-xxj5z59fy</odePageId>
+          <odeBlockId>block-1779447400570-dc5rioqlo</odeBlockId>
+          <odeIdeviceId>idevice-1779447400569-8zw7aetcy</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El alumnado deberá investigar, seleccionar y analizar distintos elementos del Patrimonio local y regional, comprendiendo su valor histórico, artístico y social. A partir de esta información, elaborará un mapa interactivo digital en el que se localicen dichos elementos, acompañados de descripciones, imágenes y otros recursos multimedia.</p>
+<p style="text-align: justify;">Con este proyecto se pretende desarrollar competencias como la investigación autónoma, el pensamiento crítico, la competencia digital y la vinculación con el entorno. Además, se fomenta el trabajo colaborativo y la capacidad de comunicar y difundir el patrimonio, contribuyendo a su valoración y conservación.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779447400569-8zw7aetcy","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El alumnado deberá investigar, seleccionar y analizar distintos elementos del Patrimonio local y regional, comprendiendo su valor histórico, artístico y social. A partir de esta información, elaborará un mapa interactivo digital en el que se localicen dichos elementos, acompañados de descripciones, imágenes y otros recursos multimedia.</p>\n<p style=\"text-align: justify;\">Con este proyecto se pretende desarrollar competencias como la investigación autónoma, el pensamiento crítico, la competencia digital y la vinculación con el entorno. Además, se fomenta el trabajo colaborativo y la capacidad de comunicar y difundir el patrimonio, contribuyendo a su valoración y conservación.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvn9-4j8847elv</odePageId>
+  <odeParentPageId>page-mpntqvn4-7ays8ixp7</odeParentPageId>
+  <pageName>Justificación</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Justificación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvn9-4j8847elv</odePageId>
+      <odeBlockId>block-1779447459606-gid4y58vu</odeBlockId>
+      <blockName>JUSTIFICACIÓN</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvn9-4j8847elv</odePageId>
+          <odeBlockId>block-1779447459606-gid4y58vu</odeBlockId>
+          <odeIdeviceId>idevice-1779447459605-0l47ej7a6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto se plantea como una continuación y mejora de una experiencia previa realizada con el mismo grupo: una ruta guiada por el patrimonio local. Aquella actividad permitió un primer acercamiento al entorno del alumnado, favoreciendo el aprendizaje a partir del contacto directo con los bienes patrimoniales. El presente proyecto se justifica como una oportunidad para consolidar y profundizar los aprendizajes previos, así como superar los problemas que surgieron en la actividad anterior. El proyecto planteado permitirá profundizar en el uso de herramientas digitales más complejas y mejorar el nivel de competencia digital del alumnado. </p>
+<p style="text-align: justify;">La elección del nivel (1ºBTO) creo que es la adecuada, ya que es el único curso en el cual se imparte la materia de Patrimonio. Así mismo, es un alumnado con un nivel de competencia digital adecuado, además de estar en un nivel académico avanzado que permite realizar proyectos de mayor complejidad. </p>
+<p style="text-align: justify;">La temporalización propuesta responde a la necesidad de dedicar tiempo específico tanto al aprendizaje técnico (uso de herramientas digitales) como al desarrollo de habilidades de investigación. Esto resulta fundamental para evitar las dificultades detectadas anteriormente y garantizar un proceso de aprendizaje más sólido.</p>
+<p style="text-align: justify;">Respecto a las materias implicadas, es un proyecto que se presta a la interdisciplinariedad, ya que además del desarrollo de la competencia digital,  la lingüística y social siempre están presentes por la temática elegida. </p>
+<p style="text-align: justify;">En cuanto al idioma, el uso del español como lengua principal asegura la precisión en la construcción del conocimiento, mientras que la posible inclusión del inglés puede enfocarse de manera más consciente, evitando traducciones automáticas sin comprensión real.</p>
+<p style="text-align: justify;">Finalmente, el producto final se configura como una herramienta que no solo recoge el aprendizaje, sino que también corrige las carencias detectadas en la actividad anterior. Frente a la simple reproducción de información en forma de presentación, se prioriza la creación de contenidos originales. De este modo, el proyecto no solo refuerza el conocimiento del patrimonio local, sino que también contribuye al desarrollo de un alumnado más autónomo y competente en el uso de las tecnologías.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779447459605-0l47ej7a6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto se plantea como una continuación y mejora de una experiencia previa realizada con el mismo grupo: una ruta guiada por el patrimonio local. Aquella actividad permitió un primer acercamiento al entorno del alumnado, favoreciendo el aprendizaje a partir del contacto directo con los bienes patrimoniales. El presente proyecto se justifica como una oportunidad para consolidar y profundizar los aprendizajes previos, así como superar los problemas que surgieron en la actividad anterior. El proyecto planteado permitirá profundizar en el uso de herramientas digitales más complejas y mejorar el nivel de competencia digital del alumnado. </p>\n<p style=\"text-align: justify;\">La elección del nivel (1ºBTO) creo que es la adecuada, ya que es el único curso en el cual se imparte la materia de Patrimonio. Así mismo, es un alumnado con un nivel de competencia digital adecuado, además de estar en un nivel académico avanzado que permite realizar proyectos de mayor complejidad. </p>\n<p style=\"text-align: justify;\">La temporalización propuesta responde a la necesidad de dedicar tiempo específico tanto al aprendizaje técnico (uso de herramientas digitales) como al desarrollo de habilidades de investigación. Esto resulta fundamental para evitar las dificultades detectadas anteriormente y garantizar un proceso de aprendizaje más sólido.</p>\n<p style=\"text-align: justify;\">Respecto a las materias implicadas, es un proyecto que se presta a la interdisciplinariedad, ya que además del desarrollo de la competencia digital,  la lingüística y social siempre están presentes por la temática elegida. </p>\n<p style=\"text-align: justify;\">En cuanto al idioma, el uso del español como lengua principal asegura la precisión en la construcción del conocimiento, mientras que la posible inclusión del inglés puede enfocarse de manera más consciente, evitando traducciones automáticas sin comprensión real.</p>\n<p style=\"text-align: justify;\">Finalmente, el producto final se configura como una herramienta que no solo recoge el aprendizaje, sino que también corrige las carencias detectadas en la actividad anterior. Frente a la simple reproducción de información en forma de presentación, se prioriza la creación de contenidos originales. De este modo, el proyecto no solo refuerza el conocimiento del patrimonio local, sino que también contribuye al desarrollo de un alumnado más autónomo y competente en el uso de las tecnologías.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvna-de4mlqbz2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Consejos sobre protección de datos</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejos sobre protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Consejos sobre protección de datos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvna-de4mlqbz2</odePageId>
+      <odeBlockId>block-1779448171883-16hlaf3u2</odeBlockId>
+      <blockName></blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvna-de4mlqbz2</odePageId>
+          <odeBlockId>block-1779448171883-16hlaf3u2</odeBlockId>
+          <odeIdeviceId>idevice-1779448171882-i3vndduyt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p></p>
+<figure class="exe-figure position-center" style="width: 800px;"><img src="{{context_path}}/content/resources/Seguridad Digital para Estudiantes Protege, Cita y Comparte Responsablemente.jpg" width="800" height="2000" alt="" />
+<figcaption class="figcaption"><span class="author">Miguel Ángel Moya</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779448171882-i3vndduyt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p></p>\n<figure class=\"exe-figure position-center\" style=\"width: 800px;\"><img src=\"{{context_path}}/content/resources/Seguridad Digital para Estudiantes Protege, Cita y Comparte Responsablemente.jpg\" width=\"800\" height=\"2000\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Miguel Ángel Moya</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnb-eyv18hw71</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Temporalización</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Temporalización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnb-eyv18hw71</odePageId>
+      <odeBlockId>block-1779446168209-4vdjxa113</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnb-eyv18hw71</odePageId>
+          <odeBlockId>block-1779446168209-4vdjxa113</odeBlockId>
+          <odeIdeviceId>idevice-1779446168208-ptvoys03r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 1536px;"><img src="{{context_path}}/content/resources/Storyboard para planificar el mapa interactivo.png" width="1536" height="864" alt="" />
+<figcaption class="figcaption"><span class="author">Miguel Ángel Moya</span>. <span class="license"><span class="sep">(</span><a href="http://creativecommons.org/licenses/" class="license" target="_blank" rel="noopener">CC BY-SA</a><span class="sep">)</span></span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779446168208-ptvoys03r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 1536px;\"><img src=\"{{context_path}}/content/resources/Storyboard para planificar el mapa interactivo.png\" width=\"1536\" height=\"864\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Miguel Ángel Moya</span>. <span class=\"license\"><span class=\"sep\">(</span><a href=\"http://creativecommons.org/licenses/\" class=\"license\" target=\"_blank\" rel=\"noopener\">CC BY-SA</a><span class=\"sep\">)</span></span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnc-fybj8e0oy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnc-fybj8e0oy</odePageId>
+      <odeBlockId>block-1779447858436-6qo1b5dop</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnc-fybj8e0oy</odePageId>
+          <odeBlockId>block-1779447858436-6qo1b5dop</odeBlockId>
+          <odeIdeviceId>idevice-1779447858433-v9rnf536t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad 1: Introducción al Patrimonio Local<br />Actividad 2: Investigando sobre nuestro patrimonio<br />Actividad 3: Seleccionamos la información<br />Actividad 4: Elaboramos el mapa interactivo<br />Actividad 5: Presentamos nuestro proyecto<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779447858433-v9rnf536t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad 1: Introducción al Patrimonio Local<br />Actividad 2: Investigando sobre nuestro patrimonio<br />Actividad 3: Seleccionamos la información<br />Actividad 4: Elaboramos el mapa interactivo<br />Actividad 5: Presentamos nuestro proyecto<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnd-3o1iry7js</odePageId>
+  <odeParentPageId>page-mpntqvnc-fybj8e0oy</odeParentPageId>
+  <pageName>Actividad 1: Introducción al Patrimonio Local</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 1: Introducción al Patrimonio Local</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 1: Introducción al Patrimonio Local</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnd-3o1iry7js</odePageId>
+      <odeBlockId>block-1779704841370-bpewyenin</odeBlockId>
+      <blockName>Actividad 1</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnd-3o1iry7js</odePageId>
+          <odeBlockId>block-1779704841370-bpewyenin</odeBlockId>
+          <odeIdeviceId>idevice-1779704841368-1344e01o8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">Al inicio de la sesión repasaremos los conceptos básicos sobre la definición de Patrimonio haciendo una lluvia de ideas sobre este tema. </p>
+<p style="text-align: justify;">Una vez realizada, elaboraremos de forma colaborativa una lista con elementos patrimoniales locales cuya relevancia suponga su inclusión en el mapa interactivo que debemos realizar como producto final. Posteriormente se realizará un cuestionario de repaso. </p>
+<p style="text-align: justify;"><strong>Criterio de evaluación</strong></p>
+<p style="text-align: justify;">1.1. Distinguir los distintos tipos de patrimonio y de bienes patrimoniales de Andalucía</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong></p>
+<p style="text-align: justify;">Todo el grupo</p>
+<p style="text-align: justify;"><strong>Duración</strong></p>
+<p style="text-align: justify;">1 sesión</p>
+<p style="text-align: justify;"><strong>Herramienta</strong></p>
+<p style="text-align: justify;">Padlet y Google Formularios</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779704841368-1344e01o8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">Al inicio de la sesión repasaremos los conceptos básicos sobre la definición de Patrimonio haciendo una lluvia de ideas sobre este tema. </p>\n<p style=\"text-align: justify;\">Una vez realizada, elaboraremos de forma colaborativa una lista con elementos patrimoniales locales cuya relevancia suponga su inclusión en el mapa interactivo que debemos realizar como producto final. Posteriormente se realizará un cuestionario de repaso. </p>\n<p style=\"text-align: justify;\"><strong>Criterio de evaluación</strong></p>\n<p style=\"text-align: justify;\">1.1. Distinguir los distintos tipos de patrimonio y de bienes patrimoniales de Andalucía</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong></p>\n<p style=\"text-align: justify;\">Todo el grupo</p>\n<p style=\"text-align: justify;\"><strong>Duración</strong></p>\n<p style=\"text-align: justify;\">1 sesión</p>\n<p style=\"text-align: justify;\"><strong>Herramienta</strong></p>\n<p style=\"text-align: justify;\">Padlet y Google Formularios</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnd-eu6nzhze8</odePageId>
+  <odeParentPageId>page-mpntqvnc-fybj8e0oy</odeParentPageId>
+  <pageName>Actividad 2: Investigando sobre nuestro patrimonio</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 2: Investigando sobre nuestro patrimonio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 2: Investigando sobre nuestro patrimonio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnd-eu6nzhze8</odePageId>
+      <odeBlockId>block-1779705055746-rkq2hcq6q</odeBlockId>
+      <blockName>Actividad 2</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnd-eu6nzhze8</odePageId>
+          <odeBlockId>block-1779705055746-rkq2hcq6q</odeBlockId>
+          <odeIdeviceId>idevice-1779705055744-3y0qvhgtg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">Una vez realizada la lista de elementos patrimoniales, seleccionaremos aquellos que deban estar presentes en el mapa interactivo. </p>
+<p style="text-align: justify;">En esta actividad los alumnos llevarán a cabo una investigación sobre la Historia, localización, características y estado de conservación de los monumentos elegidos. </p>
+<p style="text-align: justify;"><strong>Criterio de evaluación</strong></p>
+<p style="text-align: justify;">2.1. Analizar los grandes conjuntos monumentales y las principales manifestaciones artísticas de Andalucía identificando las características más destacadas que permiten su clasificación en un determinado estilo artístico. </p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong></p>
+<p style="text-align: justify;">Grupos de 4 personas</p>
+<p style="text-align: justify;"><strong>Duración</strong></p>
+<p style="text-align: justify;">2 sesiones</p>
+<p style="text-align: justify;"><strong>Herramienta</strong></p>
+<p style="text-align: justify;">Google Documentos</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779705055744-3y0qvhgtg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">Una vez realizada la lista de elementos patrimoniales, seleccionaremos aquellos que deban estar presentes en el mapa interactivo. </p>\n<p style=\"text-align: justify;\">En esta actividad los alumnos llevarán a cabo una investigación sobre la Historia, localización, características y estado de conservación de los monumentos elegidos. </p>\n<p style=\"text-align: justify;\"><strong>Criterio de evaluación</strong></p>\n<p style=\"text-align: justify;\">2.1. Analizar los grandes conjuntos monumentales y las principales manifestaciones artísticas de Andalucía identificando las características más destacadas que permiten su clasificación en un determinado estilo artístico. </p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong></p>\n<p style=\"text-align: justify;\">Grupos de 4 personas</p>\n<p style=\"text-align: justify;\"><strong>Duración</strong></p>\n<p style=\"text-align: justify;\">2 sesiones</p>\n<p style=\"text-align: justify;\"><strong>Herramienta</strong></p>\n<p style=\"text-align: justify;\">Google Documentos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvne-lqi5yu5pi</odePageId>
+  <odeParentPageId>page-mpntqvnc-fybj8e0oy</odeParentPageId>
+  <pageName>Actividad 3: Seleccionamos la información</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 3: Seleccionamos la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 3: Seleccionamos la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvne-lqi5yu5pi</odePageId>
+      <odeBlockId>block-1779705178282-3q8xgwm5n</odeBlockId>
+      <blockName>Actividad 3</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvne-lqi5yu5pi</odePageId>
+          <odeBlockId>block-1779705178282-3q8xgwm5n</odeBlockId>
+          <odeIdeviceId>idevice-1779705178280-qrj9lgcr8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">En la siguiente actividad seleccionaremos la información recopilada para elaborar textos breves y descripciones sobre cada elemento patrimonial. Además, se realizará la búsqueda de imágenes para incorporar al mapa interactivo.</p>
+<p style="text-align: justify;"><strong>Criterio de evaluación</strong></p>
+<p style="text-align: justify;">3.1. Especificar los rasgos más característicos de las principales manifestaciones culturales y artísticas de Andalucía mediante el contraste con el entorno más inmediato con el fin de seleccionar problemas y objetos de interés o estudio. </p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong></p>
+<p style="text-align: justify;">Grupos de 4 personas</p>
+<p style="text-align: justify;"><strong>Duración</strong></p>
+<p style="text-align: justify;">1 sesión</p>
+<p style="text-align: justify;"><strong>Herramienta</strong></p>
+<p style="text-align: justify;">Google Documentos</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779705178280-qrj9lgcr8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">En la siguiente actividad seleccionaremos la información recopilada para elaborar textos breves y descripciones sobre cada elemento patrimonial. Además, se realizará la búsqueda de imágenes para incorporar al mapa interactivo.</p>\n<p style=\"text-align: justify;\"><strong>Criterio de evaluación</strong></p>\n<p style=\"text-align: justify;\">3.1. Especificar los rasgos más característicos de las principales manifestaciones culturales y artísticas de Andalucía mediante el contraste con el entorno más inmediato con el fin de seleccionar problemas y objetos de interés o estudio. </p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong></p>\n<p style=\"text-align: justify;\">Grupos de 4 personas</p>\n<p style=\"text-align: justify;\"><strong>Duración</strong></p>\n<p style=\"text-align: justify;\">1 sesión</p>\n<p style=\"text-align: justify;\"><strong>Herramienta</strong></p>\n<p style=\"text-align: justify;\">Google Documentos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnf-plf8kqig7</odePageId>
+  <odeParentPageId>page-mpntqvnc-fybj8e0oy</odeParentPageId>
+  <pageName>Actividad 4: Elaboramos el mapa interactivo</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 4: Elaboramos el mapa interactivo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 4: Elaboramos el mapa interactivo</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnf-plf8kqig7</odePageId>
+      <odeBlockId>block-1779705283465-scrlod8ia</odeBlockId>
+      <blockName>Actividad 4</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnf-plf8kqig7</odePageId>
+          <odeBlockId>block-1779705283465-scrlod8ia</odeBlockId>
+          <odeIdeviceId>idevice-1779705283464-68njhutix</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">Una vez seleccionada la información, en la siguiente actividad el alumnado debe realizar el mapa interactivo sobre el Patrimonio local en Genially. Este debe ser atractivo visualmente, tener todas las localizaciones insertadas de forma correcta y recopilar toda la información reunida en las sesiones previas. </p>
+<p style="text-align: justify;"><strong>Criterio de evaluación</strong></p>
+<p style="text-align: justify;">3.2. Participar en proyectos colaborativos para desarrollar producciones de calidad.</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong></p>
+<p style="text-align: justify;">Grupos de 4 personas</p>
+<p style="text-align: justify;"><strong>Duración</strong></p>
+<p style="text-align: justify;">3 sesiones</p>
+<p style="text-align: justify;"><strong>Herramienta</strong></p>
+<p style="text-align: justify;">Genially</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779705283464-68njhutix","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">Una vez seleccionada la información, en la siguiente actividad el alumnado debe realizar el mapa interactivo sobre el Patrimonio local en Genially. Este debe ser atractivo visualmente, tener todas las localizaciones insertadas de forma correcta y recopilar toda la información reunida en las sesiones previas. </p>\n<p style=\"text-align: justify;\"><strong>Criterio de evaluación</strong></p>\n<p style=\"text-align: justify;\">3.2. Participar en proyectos colaborativos para desarrollar producciones de calidad.</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong></p>\n<p style=\"text-align: justify;\">Grupos de 4 personas</p>\n<p style=\"text-align: justify;\"><strong>Duración</strong></p>\n<p style=\"text-align: justify;\">3 sesiones</p>\n<p style=\"text-align: justify;\"><strong>Herramienta</strong></p>\n<p style=\"text-align: justify;\">Genially</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvng-6l3psgb98</odePageId>
+  <odeParentPageId>page-mpntqvnc-fybj8e0oy</odeParentPageId>
+  <pageName>Actividad 5: Presentamos nuestro proyecto</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 5: Presentamos nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividad 5: Presentamos nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvng-6l3psgb98</odePageId>
+      <odeBlockId>block-1779705378045-kocshjc4m</odeBlockId>
+      <blockName>Actividad 5</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvng-6l3psgb98</odePageId>
+          <odeBlockId>block-1779705378045-kocshjc4m</odeBlockId>
+          <odeIdeviceId>idevice-1779705378044-yx6poodd1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>Descripción</strong></p>
+<p style="text-align: justify;">Cada grupo realizará una presentación oral de su mapa interactivo, demostrando en la misma sus conocimientos sobre los diferentes bienes patrimoniales localizados. El docente asignará el orden de exposición, de forma que todos los alumnos deban conocer íntegramente su trabajo.</p>
+<p style="text-align: justify;"><strong>Criterio de evaluación</strong></p>
+<p style="text-align: justify;">4.4. Realizar actividades de explicación y difusión del patrimonio.</p>
+<p style="text-align: justify;"><strong>Agrupamiento</strong></p>
+<p style="text-align: justify;">Grupos de 4 personas</p>
+<p style="text-align: justify;"><strong>Duración</strong></p>
+<p style="text-align: justify;">1 sesión</p>
+<p style="text-align: justify;"><strong>Herramienta</strong></p>
+<p style="text-align: justify;">Genially</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779705378044-yx6poodd1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>Descripción</strong></p>\n<p style=\"text-align: justify;\">Cada grupo realizará una presentación oral de su mapa interactivo, demostrando en la misma sus conocimientos sobre los diferentes bienes patrimoniales localizados. El docente asignará el orden de exposición, de forma que todos los alumnos deban conocer íntegramente su trabajo.</p>\n<p style=\"text-align: justify;\"><strong>Criterio de evaluación</strong></p>\n<p style=\"text-align: justify;\">4.4. Realizar actividades de explicación y difusión del patrimonio.</p>\n<p style=\"text-align: justify;\"><strong>Agrupamiento</strong></p>\n<p style=\"text-align: justify;\">Grupos de 4 personas</p>\n<p style=\"text-align: justify;\"><strong>Duración</strong></p>\n<p style=\"text-align: justify;\">1 sesión</p>\n<p style=\"text-align: justify;\"><strong>Herramienta</strong></p>\n<p style=\"text-align: justify;\">Genially</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+      <odeBlockId>block-1779703814174-b8bcwdrrz</odeBlockId>
+      <blockName>Evaluación Tarea 1</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+          <odeBlockId>block-1779703814174-b8bcwdrrz</odeBlockId>
+          <odeIdeviceId>idevice-1779703814171-du6oiuyf6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para llevar a cabo la evaluación de la primera tarea, la cual es introductoria y sirve para repasar conceptos ya vistos anteriormente de forma que sirvan de base para el proyecto a realizar, se llevará a cabo un cuestionario en Google Formularios. Las preguntas versarán sobre el concepto de Patrimonio, los tipos del mismo y la importancia de conservar el Patrimonio Local. Todos ellos son conceptos clave para la consecución del producto final. </p>
+<p style="text-align: justify;">Esto nos permitirá identificar los conocimientos previos del alumnado para realizar el proyecto y reforzar aquellos que sean precisos. </p>
+<p style="text-align: justify;">Enlace al formulario:  https://forms.gle/QQbRRp8BME2GHFup8</p>
+<p style="text-align: justify;">Los resultados obtenidos a través de Google Formularios se analizarán mediante las estadísticas y gráficos que proporciona la propia herramienta, lo que permitirá detectar de manera rápida posibles dificultades o conceptos no adquiridos por el alumnado. Los resultados obtenidos permitirán adaptar posteriormente las actividades de refuerzo o ampliación según las necesidades detectadas. Los datos se registrarán digitalmente en el cuaderno digital de Séneca con la creación de una actividad evaluable, siendo calificados los criterios de evaluación con la nota obtenida en el formulario. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779703814171-du6oiuyf6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para llevar a cabo la evaluación de la primera tarea, la cual es introductoria y sirve para repasar conceptos ya vistos anteriormente de forma que sirvan de base para el proyecto a realizar, se llevará a cabo un cuestionario en Google Formularios. Las preguntas versarán sobre el concepto de Patrimonio, los tipos del mismo y la importancia de conservar el Patrimonio Local. Todos ellos son conceptos clave para la consecución del producto final. </p>\n<p style=\"text-align: justify;\">Esto nos permitirá identificar los conocimientos previos del alumnado para realizar el proyecto y reforzar aquellos que sean precisos. </p>\n<p style=\"text-align: justify;\">Enlace al formulario:  https://forms.gle/QQbRRp8BME2GHFup8</p>\n<p style=\"text-align: justify;\">Los resultados obtenidos a través de Google Formularios se analizarán mediante las estadísticas y gráficos que proporciona la propia herramienta, lo que permitirá detectar de manera rápida posibles dificultades o conceptos no adquiridos por el alumnado. Los resultados obtenidos permitirán adaptar posteriormente las actividades de refuerzo o ampliación según las necesidades detectadas. Los datos se registrarán digitalmente en el cuaderno digital de Séneca con la creación de una actividad evaluable, siendo calificados los criterios de evaluación con la nota obtenida en el formulario. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+      <odeBlockId>block-1779703869969-4hv0khdc6</odeBlockId>
+      <blockName>Evaluación de las tareas en grupo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+          <odeBlockId>block-1779703869969-4hv0khdc6</odeBlockId>
+          <odeIdeviceId>idevice-1779703869967-tj7cke5h7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La evaluación de las tareas en grupo que se realizarán en clase se evaluarán diariamente mediante la observación directa utilizando una lista de cotejo cuyos ítems serán los siguientes:</p>
+<p style="text-align: justify;">1. Participa de forma activa en el trabajo del grupo, aportando ideas, opiniones y propuestas relacionadas con la investigación sobre el patrimonio local. <br />2. Escucha, respeta y valora las opiniones de sus compañeros, manteniendo una actitud de diálogo y cooperación durante toda la actividad<br />3. Cumple de manera responsable con las tareas asignadas y colabora en la búsqueda y selección de información relevante y fiable. <br />4. Se implica en la organización y elaboración del trabajo, compartiendo materiales, ayudando al grupo y contribuyendo a resolver dificultades.</p>
+<p style="text-align: justify;">La lista de cotejo permite al profesor evaluar diariamente y de forma sencilla al alumno. Es importante que el seguimiento en tareas colaborativas sea constante, ya que se suele dar con frecuencia un trabajo desigual entre los diferentes miembros del grupo, asumiendo a menudo alguno de ellos el rol de líder mientras que el resto no se implica en el proyecto.</p>
+<p style="text-align: justify;">Los resultados obtenidos con la lista de cotejo se registrarán en el Cuaderno de Séneca mediante una nota numérica que se asignará a los criterios de evaluación de esta actividad evaluable. El análisis de estos resultados permitirá observar el funcionamiento de cada uno de los grupos, pudiéndose considerar la posibilidad de modificar los mismos en el caso de que exista un trabajo desigual entre los diferentes miembros o alguno de ellos interfiera negativamente en la evolución del proyecto. En el caso de detectarse diferentes ritmos de aprendizaje o diferentes niveles de competencia digital, las tareas se pueden distribuir en diferentes niveles de dificultad entre los miembros del grupo. Además, se podría realizar un seguimiento para proporcionar apoyo y orientación cuando sea necesario.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779703869967-tj7cke5h7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La evaluación de las tareas en grupo que se realizarán en clase se evaluarán diariamente mediante la observación directa utilizando una lista de cotejo cuyos ítems serán los siguientes:</p>\n<p style=\"text-align: justify;\">1. Participa de forma activa en el trabajo del grupo, aportando ideas, opiniones y propuestas relacionadas con la investigación sobre el patrimonio local. <br />2. Escucha, respeta y valora las opiniones de sus compañeros, manteniendo una actitud de diálogo y cooperación durante toda la actividad<br />3. Cumple de manera responsable con las tareas asignadas y colabora en la búsqueda y selección de información relevante y fiable. <br />4. Se implica en la organización y elaboración del trabajo, compartiendo materiales, ayudando al grupo y contribuyendo a resolver dificultades.</p>\n<p style=\"text-align: justify;\">La lista de cotejo permite al profesor evaluar diariamente y de forma sencilla al alumno. Es importante que el seguimiento en tareas colaborativas sea constante, ya que se suele dar con frecuencia un trabajo desigual entre los diferentes miembros del grupo, asumiendo a menudo alguno de ellos el rol de líder mientras que el resto no se implica en el proyecto.</p>\n<p style=\"text-align: justify;\">Los resultados obtenidos con la lista de cotejo se registrarán en el Cuaderno de Séneca mediante una nota numérica que se asignará a los criterios de evaluación de esta actividad evaluable. El análisis de estos resultados permitirá observar el funcionamiento de cada uno de los grupos, pudiéndose considerar la posibilidad de modificar los mismos en el caso de que exista un trabajo desigual entre los diferentes miembros o alguno de ellos interfiera negativamente en la evolución del proyecto. En el caso de detectarse diferentes ritmos de aprendizaje o diferentes niveles de competencia digital, las tareas se pueden distribuir en diferentes niveles de dificultad entre los miembros del grupo. Además, se podría realizar un seguimiento para proporcionar apoyo y orientación cuando sea necesario.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+      <odeBlockId>block-1779703935433-a9k56hx9k</odeBlockId>
+      <blockName>Evaluación del proyecto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvng-vpjzm1eql</odePageId>
+          <odeBlockId>block-1779703935433-a9k56hx9k</odeBlockId>
+          <odeIdeviceId>idevice-1779703935432-9of2380db</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 100.023%; height: 268.8px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Ítem de evaluación</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Excelente</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Notable</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Aprobado</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Suspenso</td>
+</tr>
+<tr style="height: 56.8px;">
+<td style="width: 19.9768%; height: 56.8px; border: 2px solid #000000;">Calidad de la información</td>
+<td style="width: 19.9768%; height: 56.8px; border: 2px solid #000000;">Información muy completa, precisa y bien documentada; incluye contexto histórico-artístico relevante y fuentes fiables bien citadas </td>
+<td style="width: 19.9768%; height: 56.8px; border: 2px solid #000000;">Información adecuada y mayormente correcta; pocas imprecisiones; fuentes presentes</td>
+<td style="width: 19.9768%; height: 56.8px; border: 2px solid #000000;">Información básica con algunas lagunas o errores; escasas referencias </td>
+<td style="width: 19.9768%; height: 56.8px; border: 2px solid #000000;">Información pobre, incorrecta o sin fuentes </td>
+</tr>
+<tr style="height: 80.8px;">
+<td style="width: 19.9768%; height: 80.8px; border: 2px solid #000000;">Selección de los elementos patrimoniales </td>
+<td style="width: 19.9768%; height: 80.8px; border: 2px solid #000000;">Selección muy variada y representativa del patrimonio local (material/inmaterial); justificación clara </td>
+<td style="width: 19.9768%; height: 80.8px; border: 2px solid #000000;">Buena selección, aunque algo limitada o con poca justificación</td>
+<td style="width: 19.9768%; height: 80.8px; border: 2px solid #000000;">Selección poco variada o poco relevante </td>
+<td style="width: 19.9768%; height: 80.8px; border: 2px solid #000000;">Selección inadecuada</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Mapa interactivo </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Mapa muy bien organizado, intuitivo, atractivo y completamente funcional (enlaces, multimedia, geolocalización) </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Mapa claro y funcional, con pequeños fallos de diseño o navegación </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Mapa comprensible pero con problemas de organización o funcionamiento </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Mapa incompleto o con fallos graves </td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Uso de recursos digitales</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Excelente uso de herramientas digitales (imágenes, vídeos…); presentación muy creativa</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Buen uso de recursos digitales; presentación cuidada</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Uso básico de recursos digitales; poca originalidad</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Uso muy limitado o incorrecto de herramientas digitales</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Exposición oral  </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Exposición clara, fluida y bien estructurada; dominio del tema y lenguaje adecuado; buena interacción </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Exposición comprensible y ordenada; pequeños fallos de expresión </td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Exposición poco fluida o con dificultades de claridad</td>
+<td style="width: 19.9768%; height: 32.8px; border: 2px solid #000000;">Exposición desorganizada, difícil de entender o muy incompleta </td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779703935432-9of2380db","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 100.023%; height: 268.8px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Ítem de evaluación</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Excelente</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Notable</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Aprobado</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Suspenso</td>\n</tr>\n<tr style=\"height: 56.8px;\">\n<td style=\"width: 19.9768%; height: 56.8px; border: 2px solid #000000;\">Calidad de la información</td>\n<td style=\"width: 19.9768%; height: 56.8px; border: 2px solid #000000;\">Información muy completa, precisa y bien documentada; incluye contexto histórico-artístico relevante y fuentes fiables bien citadas </td>\n<td style=\"width: 19.9768%; height: 56.8px; border: 2px solid #000000;\">Información adecuada y mayormente correcta; pocas imprecisiones; fuentes presentes</td>\n<td style=\"width: 19.9768%; height: 56.8px; border: 2px solid #000000;\">Información básica con algunas lagunas o errores; escasas referencias </td>\n<td style=\"width: 19.9768%; height: 56.8px; border: 2px solid #000000;\">Información pobre, incorrecta o sin fuentes </td>\n</tr>\n<tr style=\"height: 80.8px;\">\n<td style=\"width: 19.9768%; height: 80.8px; border: 2px solid #000000;\">Selección de los elementos patrimoniales </td>\n<td style=\"width: 19.9768%; height: 80.8px; border: 2px solid #000000;\">Selección muy variada y representativa del patrimonio local (material/inmaterial); justificación clara </td>\n<td style=\"width: 19.9768%; height: 80.8px; border: 2px solid #000000;\">Buena selección, aunque algo limitada o con poca justificación</td>\n<td style=\"width: 19.9768%; height: 80.8px; border: 2px solid #000000;\">Selección poco variada o poco relevante </td>\n<td style=\"width: 19.9768%; height: 80.8px; border: 2px solid #000000;\">Selección inadecuada</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Mapa interactivo </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Mapa muy bien organizado, intuitivo, atractivo y completamente funcional (enlaces, multimedia, geolocalización) </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Mapa claro y funcional, con pequeños fallos de diseño o navegación </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Mapa comprensible pero con problemas de organización o funcionamiento </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Mapa incompleto o con fallos graves </td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Uso de recursos digitales</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Excelente uso de herramientas digitales (imágenes, vídeos…); presentación muy creativa</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Buen uso de recursos digitales; presentación cuidada</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Uso básico de recursos digitales; poca originalidad</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Uso muy limitado o incorrecto de herramientas digitales</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Exposición oral  </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Exposición clara, fluida y bien estructurada; dominio del tema y lenguaje adecuado; buena interacción </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Exposición comprensible y ordenada; pequeños fallos de expresión </td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Exposición poco fluida o con dificultades de claridad</td>\n<td style=\"width: 19.9768%; height: 32.8px; border: 2px solid #000000;\">Exposición desorganizada, difícil de entender o muy incompleta </td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvni-88v9fnedh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas de curación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas de curación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvni-88v9fnedh</odePageId>
+      <odeBlockId>block-1779703403218-2yaln5qh0</odeBlockId>
+      <blockName>SYMBALOO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvni-88v9fnedh</odePageId>
+          <odeBlockId>block-1779703403218-2yaln5qh0</odeBlockId>
+          <odeIdeviceId>idevice-1779703403214-2xf79urus</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>https://www.symbaloo.com/shared/AAAAAfJKYlcAA41-5EXr6w==</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779703403214-2xf79urus","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>https://www.symbaloo.com/shared/AAAAAfJKYlcAA41-5EXr6w==</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mpntqvni-88v9fnedh</odePageId>
+      <odeBlockId>block-1779703480680-mkhpn25yk</odeBlockId>
+      <blockName>DIIGO</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvni-88v9fnedh</odePageId>
+          <odeBlockId>block-1779703480680-mkhpn25yk</odeBlockId>
+          <odeIdeviceId>idevice-1779703480679-d980fbeeg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>https://www.diigo.com/item/note/btnx6/nouh?k=ed87665173026afedf70962246cc2ae9</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779703480679-d980fbeeg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>https://www.diigo.com/item/note/btnx6/nouh?k=ed87665173026afedf70962246cc2ae9</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnj-shpwkaa7w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnj-shpwkaa7w</odePageId>
+      <odeBlockId>block-1779446336816-is5fkb9t5</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnj-shpwkaa7w</odePageId>
+          <odeBlockId>block-1779446336816-is5fkb9t5</odeBlockId>
+          <odeIdeviceId>idevice-1779446336814-bzld4g9mk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="2" style="width: 100.023%; height: 220.8px; border-color: #000000; border-style: solid;">
+<tbody>
+<tr style="height: 56.8px;">
+<td style="width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;">TAREA</td>
+<td style="width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;">CRITERIO DE EVALUACIÓN </td>
+<td style="width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;">AGRUPAMIENTO</td>
+<td style="width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;">DURACIÓN</td>
+<td style="width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;">HERRAMIENTA</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 20.0003%; height: 32.8px; border-style: solid; border-width: 1px; text-align: center;">
+<p>ACTIVIDAD 1:  INTRODUCCIÓN AL PATRIMONIO LOCAL</p>
+<p>Elaborar de forma colaborativa una lista con elementos patrimoniales locales cuya relevancia suponga su inclusión en el mapa interactivo que debemos realizar como producto final.</p>
+</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">1.1. Distinguir los distintos tipos de patrimonio y de bienes patrimoniales de Andalucía</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Todo el grupo</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">1 sesión</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Padlet para elaborar la lista de elementos de forma colaborativa</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">
+<p>ACTIVIDAD 2: INVESTIGANDO SOBRE EL PATRIMONIO LOCAL</p>
+<p>Una vez realizada la lista de elementos patrimoniales, seleccionaremos aquellos que deban estar presentes en el mapa interactivo. </p>
+<p>En esta actividad los alumnos llevarán a cabo una investigación sobre la Historia, localización, características y estado de conservación de los monumentos elegidos. </p>
+</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">2.1. Analizar los grandes conjuntos monumentales y las principales manifestaciones artísticas de Andalucía identificando las características más destacadas que permiten su clasificación en un determinado estilo artístico. </td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;"> Grupos de 4 personas<br /></td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">2 sesiones</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Google Documentos</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">
+<p>ACTIVIDAD 3: SELECCIÓN DE LA INFORMACIÓN</p>
+<p>En la siguiente actividad seleccionaremos la información recopilada para elaborar textos breves y descripciones sobre cada elemento patrimonial. Además, se realizará la búsqueda de imágenes para incorporar al mapa interactivo.</p>
+</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">3.1. Especificar los rasgos más característicos de las principales manifestaciones culturales y artísticas de Andalucía mediante el contraste con el entorno más inmediato con el fin de seleccionar problemas y objetos de interés o estudio.</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;"> Grupos de 4 personas<br /></td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">1 sesión</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Google Documentos</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">
+<p>ACTIVIDAD 4: ELABORACIÓN DEL MAPA INTERACTIVO</p>
+<p>Una vez seleccionada la información, en la siguiente actividad el alumnado debe realizar el mapa interactivo sobre el Patrimonio local en Genially. Este debe ser atractivo visualmente, tener todas las localizaciones insertadas de forma correcta y recopilar toda la información reunida en las sesiones previas. </p>
+</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">3.2. Participar en proyectos colaborativos para desarrollar producciones de calidad.</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;"> Grupos de 4 personas<br /></td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">3 sesiones</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Genially</td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">
+<p>ACTIVIDAD 5: PRESENTACIÓN DEL PROYECTO</p>
+<p>Cada grupo realizará una presentación oral de su mapa interactivo, demostrando en la misma sus conocimientos sobre los diferentes bienes patrimoniales localizados. El docente asignará el orden de exposición, de forma que todos los alumnos deban conocer íntegramente su trabajo.</p>
+</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">4.4. Realizar actividades de explicación y difusión del patrimonio.</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;"> Grupos de 4 personas<br /></td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">1 sesión</td>
+<td style="width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;">Genially</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779446336814-bzld4g9mk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"2\" style=\"width: 100.023%; height: 220.8px; border-color: #000000; border-style: solid;\">\n<tbody>\n<tr style=\"height: 56.8px;\">\n<td style=\"width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;\">TAREA</td>\n<td style=\"width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;\">CRITERIO DE EVALUACIÓN </td>\n<td style=\"width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;\">AGRUPAMIENTO</td>\n<td style=\"width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;\">DURACIÓN</td>\n<td style=\"width: 20.0003%; height: 56.8px; text-align: center; border-style: solid; border-width: 1px;\">HERRAMIENTA</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 20.0003%; height: 32.8px; border-style: solid; border-width: 1px; text-align: center;\">\n<p>ACTIVIDAD 1:  INTRODUCCIÓN AL PATRIMONIO LOCAL</p>\n<p>Elaborar de forma colaborativa una lista con elementos patrimoniales locales cuya relevancia suponga su inclusión en el mapa interactivo que debemos realizar como producto final.</p>\n</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">1.1. Distinguir los distintos tipos de patrimonio y de bienes patrimoniales de Andalucía</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Todo el grupo</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">1 sesión</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Padlet para elaborar la lista de elementos de forma colaborativa</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">\n<p>ACTIVIDAD 2: INVESTIGANDO SOBRE EL PATRIMONIO LOCAL</p>\n<p>Una vez realizada la lista de elementos patrimoniales, seleccionaremos aquellos que deban estar presentes en el mapa interactivo. </p>\n<p>En esta actividad los alumnos llevarán a cabo una investigación sobre la Historia, localización, características y estado de conservación de los monumentos elegidos. </p>\n</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">2.1. Analizar los grandes conjuntos monumentales y las principales manifestaciones artísticas de Andalucía identificando las características más destacadas que permiten su clasificación en un determinado estilo artístico. </td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\"> Grupos de 4 personas<br /></td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">2 sesiones</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Google Documentos</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">\n<p>ACTIVIDAD 3: SELECCIÓN DE LA INFORMACIÓN</p>\n<p>En la siguiente actividad seleccionaremos la información recopilada para elaborar textos breves y descripciones sobre cada elemento patrimonial. Además, se realizará la búsqueda de imágenes para incorporar al mapa interactivo.</p>\n</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">3.1. Especificar los rasgos más característicos de las principales manifestaciones culturales y artísticas de Andalucía mediante el contraste con el entorno más inmediato con el fin de seleccionar problemas y objetos de interés o estudio.</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\"> Grupos de 4 personas<br /></td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">1 sesión</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Google Documentos</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">\n<p>ACTIVIDAD 4: ELABORACIÓN DEL MAPA INTERACTIVO</p>\n<p>Una vez seleccionada la información, en la siguiente actividad el alumnado debe realizar el mapa interactivo sobre el Patrimonio local en Genially. Este debe ser atractivo visualmente, tener todas las localizaciones insertadas de forma correcta y recopilar toda la información reunida en las sesiones previas. </p>\n</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">3.2. Participar en proyectos colaborativos para desarrollar producciones de calidad.</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\"> Grupos de 4 personas<br /></td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">3 sesiones</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Genially</td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">\n<p>ACTIVIDAD 5: PRESENTACIÓN DEL PROYECTO</p>\n<p>Cada grupo realizará una presentación oral de su mapa interactivo, demostrando en la misma sus conocimientos sobre los diferentes bienes patrimoniales localizados. El docente asignará el orden de exposición, de forma que todos los alumnos deban conocer íntegramente su trabajo.</p>\n</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">4.4. Realizar actividades de explicación y difusión del patrimonio.</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\"> Grupos de 4 personas<br /></td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">1 sesión</td>\n<td style=\"width: 20.0003%; height: 32.8px; text-align: center; border-style: solid; border-width: 1px;\">Genially</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mpntqvnk-uxe1pq848</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mpntqvnk-uxe1pq848</odePageId>
+      <odeBlockId>block-1779705681343-4qqczyfwf</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mpntqvnk-uxe1pq848</odePageId>
+          <odeBlockId>block-1779705681343-4qqczyfwf</odeBlockId>
+          <odeIdeviceId>idevice-1779705681340-7f88u1b9f</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">RUTA PATRIMONIO LOCAL</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">REA consistente en la elaboración de una ruta patrimonial por el municipio de Alhama de Almería con el alumnado de 1º BTO en la asignatura "Patrimonio Cultural y Artístico de Andalucía"</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Miguel Ángel Moya Vizcaíno</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
